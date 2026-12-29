@@ -56,9 +56,7 @@ class notification {
      * @return string
      */
     public static function get_report_url(): string {
-        global $CFG;
-
-        return (new \moodle_url('/' . $CFG->admin . '/tool/updatecheck/index.php'))->out(false);
+        return (new \moodle_url('/admin/tool/updatecheck/index.php'))->out(false);
     }
 
     /**

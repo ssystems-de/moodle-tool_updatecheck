@@ -45,7 +45,7 @@ final class cli_test extends \advanced_testcase {
         $OUTPUT = $PAGE->get_renderer('core', null, RENDERER_TARGET_CLI);
 
         ob_start();
-        $exitcode = require($CFG->dirroot . '/' . $CFG->admin . '/tool/updatecheck/cli/checks.php');
+        $exitcode = require($CFG->dirroot . '/admin/tool/updatecheck/cli/checks.php');
         $output = ob_get_clean();
 
         return [$exitcode, $output];
