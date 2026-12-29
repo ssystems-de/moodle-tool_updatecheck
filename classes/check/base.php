@@ -56,11 +56,9 @@ abstract class base extends check {
      * @return \action_link|null
      */
     public function get_action_link(): ?\action_link {
-        global $CFG;
-
         // Compose and return a link to the report page.
         return new \action_link(
-            new \moodle_url('/' . $CFG->admin . '/tool/updatecheck/index.php'),
+            new \moodle_url('/admin/tool/updatecheck/index.php'),
             get_string('pluginname', 'tool_updatecheck')
         );
     }

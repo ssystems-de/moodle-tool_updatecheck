@@ -210,7 +210,7 @@ class updateinfo {
         $settingname = get_string('updateautocheck', 'core_admin');
         if (empty($CFG->disableupdatenotifications)) {
             $setting = \html_writer::link(
-                new \moodle_url('/' . $CFG->admin . '/settings.php', ['section' => 'updatenotifications'], 'admin-updateautocheck'),
+                new \moodle_url('/admin/settings.php', ['section' => 'updatenotifications'], 'admin-updateautocheck'),
                 $settingname
             );
         } else {

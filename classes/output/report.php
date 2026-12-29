@@ -53,13 +53,13 @@ class report implements \renderable, \templatable {
             'fetchfailureinfo' => updateinfo::get_last_fetch_failure_info(),
             'coreautocheckdisabledinfo' => updateinfo::get_core_autocheck_disabled_info(),
             'fetchbutton' => (new \single_button(
-                new \moodle_url('/' . $CFG->admin . '/tool/updatecheck/index.php', ['fetch' => 1]),
+                new \moodle_url('/admin/tool/updatecheck/index.php', ['fetch' => 1]),
                 get_string('reportfetchnow', 'tool_updatecheck'),
                 'post',
                 \single_button::BUTTON_PRIMARY
             ))->export_for_template($output),
             'settingsurl' => (new \moodle_url(
-                '/' . $CFG->admin . '/settings.php',
+                '/admin/settings.php',
                 ['section' => 'tool_updatecheck_settings']
             ))->out(false),
             'statusurl' => (new \moodle_url('/report/status/index.php'))->out(false),
