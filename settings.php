@@ -32,7 +32,7 @@ if ($hassiteconfig) {
     $reportpage = new admin_externalpage(
         'tool_updatecheck_report',
         get_string('pluginname', 'tool_updatecheck', null, true),
-        new moodle_url('/' . $CFG->admin . '/tool/updatecheck/index.php'),
+        new moodle_url('/admin/tool/updatecheck/index.php'),
         'moodle/site:config'
     );
     $ADMIN->add('reports', $reportpage);
