@@ -133,7 +133,7 @@ final class notification_test extends \advanced_testcase {
 
         // The message links to the report of this plugin and not to the pages of Moodle core, which do not show
         // any updates if update notifications are disabled in Moodle core.
-        $reporturl = (new \moodle_url('/' . $CFG->admin . '/tool/updatecheck/index.php'))->out(false);
+        $reporturl = (new \moodle_url('/admin/tool/updatecheck/index.php'))->out(false);
         $this->assertStringContainsString($reporturl, $message->fullmessage);
         $this->assertSame($reporturl, $message->contexturl);
         $this->assertStringNotContainsString('/plugins.php', $message->fullmessage);
